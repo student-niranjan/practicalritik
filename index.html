@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple HTML Page</title>
+  <style>
+    /* Minimal, readable styling */
+    :root {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      line-height: 1.4;
+      color-scheme: light;
+    }
+    body {
+      margin: 0;
+      padding: 1.25rem;
+      background: #f7f8fb;
+      color: #111827;
+    }
+    header, footer { max-width: 900px; margin: 0 auto; }
+    main { max-width: 900px; margin: 1rem auto; background: white; padding: 1rem 1.25rem; border-radius: 10px; box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+    h1 { margin: 0 0 0.5rem 0; font-size: 1.5rem; }
+    p { margin: 0 0 1rem 0; }
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 0.9rem;
+      border-radius: 8px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .btn:active { transform: translateY(1px); }
+    .controls { margin-top: 0.75rem; }
+    small { color: #667085; }
+  </style>
+</head>
+<body>
+  <header role="banner" aria-label="Site header">
+    <nav aria-label="Main navigation" style="max-width:900px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;">
+      <div><strong>MySite</strong></div>
+      <div><a href="#main">Skip to content</a></div>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <h1>Welcome — simple HTML example</h1>
+    <p>This is a minimal, self-contained HTML page with a button that shows a message and a tiny form to demonstrate interaction.</p>
+
+    <div class="controls">
+      <button id="greetBtn" class="btn" type="button">Say hi</button>
+    </div>
+
+    <section aria-labelledby="form-heading" style="margin-top:1rem;">
+      <h2 id="form-heading" style="font-size:1.05rem;margin-top:0.75rem;">Try the quick form</h2>
+      <form id="sampleForm" onsubmit="return false;">
+        <label for="name" style="display:block;margin-bottom:0.25rem;">Your name</label>
+        <input id="name" name="name" type="text" placeholder="Jane" style="padding:0.45rem;border-radius:6px;border:1px solid #d1d5db;width:100%;max-width:320px;" />
+        <div style="margin-top:0.6rem;">
+          <button id="submitBtn" class="btn" type="s
